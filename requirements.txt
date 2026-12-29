@@ -1,0 +1,4 @@
+python-telegram-bot==21.6
+pytesseract==0.3.13
+pillow==10.4.0
+streamlit==1.39.0
